@@ -31,6 +31,11 @@ Quick reference so the code doesn't need re-reading. Update the relevant line wh
 ## Design mockups
 - Claude Design canvas "Portfolio Comic Redesign" (claude.ai artifact U9QFE7J8TZM1UEu1QAUWL7): round 1 game styles (dropped), round 2 D/E/F; E chosen.
 
+## Analytics
+- IDs in `analytics` in content.jsx (`ga4`, `cloudflare`); empty = off. Loaded by `src/lib/analytics.jsx` from main.jsx (Umami removed).
+- Cloudflare Web Analytics: cookie-free beacon, always on, `spa: true`.
+- GA4: only after consent. `CookieNotice.jsx` (sticky note, bottom-right) stores `analytics-consent` = granted|denied in localStorage; footer "Cookie settings" reopens it; revoking sets ga-disable and clears `_ga` cookies. SPA page views rely on GA4 enhanced measurement (history changes).
+
 ## Build / checks
 - `npm run dev`, `npm test` (Jest, includes route tests in `src/__tests__/routes.test.jsx`), `npm run lint`, `npm run build` (fetches Medium first; falls back to committed `src/data/medium.json`).
 - Hosted on Netlify.

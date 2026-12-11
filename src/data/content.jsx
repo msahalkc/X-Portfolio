@@ -9,6 +9,13 @@ export const site = {
   medium: "https://msahalkc.medium.com/",
 };
 
+// Analytics IDs (both public by design). Leave one empty to switch that tool off.
+// Google Analytics loads only after the visitor agrees in the cookie notice; Cloudflare is cookie-free and always on.
+export const analytics = {
+  ga4: "", // Measurement ID, e.g. "G-XXXXXXXXXX"
+  cloudflare: "", // Web Analytics token from the beacon snippet
+};
+
 // Section anchors on the home page. Project pages link back with "/#id".
 export const nav = [
   { id: "projects", label: "Projects" },

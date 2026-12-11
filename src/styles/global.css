@@ -343,3 +343,17 @@ footer .sig { font-size: 28px; color: var(--ink); }
   .doodle path { stroke-dashoffset: 0; transition: none; }
   .hl { background-size: 100% 100%, 100% 30%; transition: none; }
 }
+
+/* ---------- Cookie notice (only when a GA4 ID is set) ---------- */
+.cookie-notice {
+  position: fixed; z-index: 40; right: max(16px, env(safe-area-inset-right, 0px)); bottom: max(16px, env(safe-area-inset-bottom, 0px));
+  width: min(360px, calc(100vw - 32px)); display: flex; flex-direction: column; gap: 10px; transform: rotate(-1.2deg);
+}
+.cookie-notice p { font-size: 15px; line-height: 1.5; }
+.cookie-notice .cookie-title { font-size: 26px; line-height: 1.1; }
+.cookie-notice .btn { min-height: 44px; }
+.cookie-notice .btn-dark { background: var(--note-ink); color: #fff8d6; border-color: var(--note-ink); }
+.cookie-notice .btn-dark:hover { background: #a3311f; border-color: #a3311f; color: #fff; }
+.cookie-notice .btn-line { color: var(--note-ink); border-color: var(--note-ink); }
+.link-btn { background: none; border: 0; padding: 0; font: inherit; color: inherit; text-decoration: underline; cursor: pointer; }
+.link-btn:hover { color: var(--red); }
