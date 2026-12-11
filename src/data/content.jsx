@@ -85,10 +85,13 @@ export const products = [
     note: "No ads, no trackers, nothing to sell. Phone + watch.",
     scribble: "no ads, no trackers, phone + watch",
     tilt: "0.8deg",
-    label: "Android + Wear OS · coming soon · free",
+    label: "Android + Wear OS · live on Google Play · free",
     name: "Adahly",
     tagline: "Prayer and Quran habits, without ads or anyone watching.",
-    links: [{ href: "https://adahly.com", text: "adahly.com", accent: true }],
+    links: [
+      { href: "https://adahly.com", text: "adahly.com", accent: true },
+      { href: "https://play.google.com/store/apps/details?id=com.adahly.app", text: "Google Play" },
+    ],
     shot: {
       src: "/projects/adahly.webp",
       alt: "Adahly homepage: 'Pray on time. Read every day. Keep the lantern lit.' beside a phone showing today's prayer times",
