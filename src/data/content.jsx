@@ -13,7 +13,7 @@ export const site = {
 // Google Analytics loads only after the visitor agrees in the cookie notice; Cloudflare is cookie-free and always on.
 export const analytics = {
   ga4: "", // Measurement ID, e.g. "G-XXXXXXXXXX"
-  cloudflare: "", // Web Analytics token from the beacon snippet
+  cloudflare: "4ca07f1bab894bfaa788af4f2d86be78", // Web Analytics token from the beacon snippet
 };
 
 // Section anchors on the home page. Project pages link back with "/#id".
