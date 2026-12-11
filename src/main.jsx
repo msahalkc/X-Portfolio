@@ -4,7 +4,11 @@ import App from "./App";
 import ErrorBoundary from "./components/ErrorBoundary";
 import NotFound from "./components/NotFound";
 import ProjectPage from "./components/ProjectPage";
+import { analytics } from "./data/content";
+import { startAnalytics } from "./lib/analytics";
 import "./styles/global.css";
+
+startAnalytics(analytics);
 
 const router = createBrowserRouter([
   { path: "/", element: <App />, errorElement: <NotFound /> },

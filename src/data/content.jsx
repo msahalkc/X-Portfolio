@@ -9,6 +9,11 @@ export const site = {
   medium: "https://msahalkc.medium.com/",
 };
 
+// Cloudflare Web Analytics token (public by design; cookie-free, so no consent notice). Empty = off.
+export const analytics = {
+  cloudflare: "4ca07f1bab894bfaa788af4f2d86be78",
+};
+
 // Section anchors on the home page. Project pages link back with "/#id".
 export const nav = [
   { id: "projects", label: "Projects" },

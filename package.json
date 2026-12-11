@@ -7,7 +7,7 @@
     "dev": "vite",
     "prebuild": "node scripts/fetch-medium.mjs",
     "build": "vite build",
-    "postbuild": "node scripts/prerender-meta.mjs",
+    "postbuild": "node scripts/prerender-meta.mjs && node scripts/sitemap.mjs",
     "og": "node scripts/make-og.mjs",
     "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview",
