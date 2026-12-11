@@ -24,5 +24,5 @@ npm install
 npm run dev       # http://localhost:5173
 npm test
 npm run lint
-npm run build     # fetches Medium posts, builds to dist/, then writes per-project preview pages
+npm run build     # fetches Medium posts, builds to dist/, then writes per-project preview pages and sitemap.xml
 ```
